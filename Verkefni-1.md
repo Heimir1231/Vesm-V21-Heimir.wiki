@@ -3,4 +3,9 @@
 2. kóði eftir breytingu: https://github.com/Heimir1231/Vesm-V21-Heimir/blob/main/talning/talning.ino
 
 **7-Segment fjórar tölur (3%)**
-1.
+1.  ![20210322_135604](https://user-images.githubusercontent.com/70374577/112002351-b315ef80-8b17-11eb-9162-63bcda12295c.jpg)
+2. 
+  i. Þá birtist ein tala í einu.
+
+  ii. Vegna þess að það er alltaf einhver seinkunn á skjáum en hún er svo lítil að við sjáum það nánast aldrei, en þegar að ég hækkaði delay upp í 100ms þá 
+      birtist bara ein tala í einu með sekúndu delay.  
