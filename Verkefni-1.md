@@ -1,6 +1,7 @@
 **7-Segment ein tala (3%)**
 1. Common Cathode. Common Cathode og Common Anode eru nánast eins nema það að Common Cathode er að cathodarnir eru beintengdir hvort öðru á meðan að anodes eru bara tengdir samann
 2. kóði eftir breytingu: https://github.com/Heimir1231/Vesm-V21-Heimir/blob/main/talning/talning.ino
+3. Vídeó þar sem að þetta virkar: https://youtu.be/TBkyBmILdvA
 
 **7-Segment fjórar tölur (3%)**
 1.  ![20210322_135604](https://user-images.githubusercontent.com/70374577/112002351-b315ef80-8b17-11eb-9162-63bcda12295c.jpg)
