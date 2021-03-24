@@ -18,5 +18,8 @@
     ii. Vegna þess að það er alltaf einhver seinkunn á skjáum en hún er svo lítil að við sjáum það nánast aldrei, en þegar að ég hækkaði delay upp í 
         100ms þá birtist bara ein tala í einu með sekúndu delay.  
 
-
-**Er ekki búinn. á eftir að gera verkefni 4**
+**7-Segment 4 tölustafir með dht11 og takka. (5%)**  
+Raki:  
+![20210324_212521](https://user-images.githubusercontent.com/70374577/112385471-9203f900-8ce7-11eb-8f12-d806e6f333ac.jpg)  
+Hiti:  
+![20210324_212508](https://user-images.githubusercontent.com/70374577/112385476-93cdbc80-8ce7-11eb-93b9-19ad6f99fe0c.jpg)  
