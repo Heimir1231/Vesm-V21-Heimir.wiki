@@ -1,3 +1,8 @@
+**DHT11 og serial monitor (3%)**  
+1. DHT11 skynjarinn tekur að sér loft og kremur það á milli tveggja plata sem að mælir síðan hita og raka í loftinu og skilar því síðan í tölvuna.  
+2. ![20210324_190313](https://user-images.githubusercontent.com/70374577/112369358-02088400-8cd4-11eb-9f99-e39208d214f3.jpg)
+  
+  
 **7-Segment ein tala (3%)**
 1. Common Cathode. Common Cathode og Common Anode eru nánast eins nema það að Common Cathode er að cathodarnir eru beintengdir hvort öðru á meðan að anodes eru bara tengdir samann
 2. Vídeó þar sem að þetta virkar: https://youtu.be/TBkyBmILdvA
