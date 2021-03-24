@@ -11,3 +11,6 @@
 
   ii. Vegna þess að það er alltaf einhver seinkunn á skjáum en hún er svo lítil að við sjáum það nánast aldrei, en þegar að ég hækkaði delay upp í 100ms þá 
       birtist bara ein tala í einu með sekúndu delay.  
+
+
+**Er ekki búinn. á eftir að gera verkefni 1 og 4**
