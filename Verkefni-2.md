@@ -1,0 +1,1 @@
+**1. Að vinna með hliðræn gildi (4%)**  
