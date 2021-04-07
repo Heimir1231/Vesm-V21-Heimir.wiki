@@ -1,0 +1,1 @@
+**Þráðlaus fjarstýring fyrir bíl (10%)**
