@@ -17,5 +17,10 @@
 **4.4. H-Bridge (1%)**  
   
 1. Það er notað L293D í að stjórna hraða í mótorum.
-2. Munurinn er að D í L293D þýðir að það er díód innbygt. L293 er ekki með það innbygt
+2. Munurinn er að D í L293D þýðir að það er díód innbygt. L293 er ekki með það innbygt  
   
+**4.5. DC motor reversing (2%)**  
+  
+1. Það er byrjað með 'write' fall sem að tekur inn upplýsingar frá snúnings viðnáminu og notar það til þess að stilla hraðann. ef að takkin er niðri þá fer mótorinn afturubak. annars fer mótorinn í sína ákveðna leið.  
+2. pinni 8 heitir VCC1 og hann fær 5v á meðan að pinni 16 fær rafmagn frá því að keyra mótorinn. það getur verið allt frá 4.5V til 
+  36V
