@@ -7,3 +7,10 @@
 
 1. Vegna þess að servó mótorinn getur tekið rosalega mikið rafmagn í byrjun sem að getur endurræst arduinoið. Rafþéttirnir geyma rafmagnið svo að mótorinn tekur ekki beint frá arduinoinu.  
 2. miðju púnkt (90°)  
+  
+**4.3. DC Motors (1%)**  
+  
+1. Til þess að við getum stjórnað hraðanum með þess að senda inn tölu milli 0 og 255.  
+2. Vegna þess að mótorinn getur tekið meiri rafmagn heldur enn 5v Usb getur höndlað.  
+3. Servo mótor snýst bara um 180° en venjulegur mótor 360°.  
+  
