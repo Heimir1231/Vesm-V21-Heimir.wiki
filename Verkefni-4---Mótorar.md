@@ -2,3 +2,6 @@
 1. Rafhlöður búa til sitt eigið rafmagn á meðan að Rafþéttar geyma það bara. Rafþéttar búa ekki til rafmagn. 
 2. Transistor tekur inn straum og magnar það.  
 3. base, collector og emitter.
+**4.2. Servo Motors (2%)**
+1. ..
+2. 90° sem er líka miðju 
