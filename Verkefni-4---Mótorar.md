@@ -1,7 +1,7 @@
 **4.1. Rafþéttar (e. capasitors) og Transistorar (1%)**  
 1. Rafhlöður búa til sitt eigið rafmagn á meðan að Rafþéttar geyma það bara. Rafþéttar búa ekki til rafmagn.   
 2. Transistor tekur inn straum og magnar það.    
-3. base, collector og emitter.  
+3. base, collector og emitter.
 **4.2. Servo Motors (2%)**
 1. Vegna þess að servó mótorinn getur tekið rosalega mikið rafmagn í byrjun sem að getur endurræst arduinoið. Rafþéttirnir geyma rafmagnið svo að mótorinn tekur ekki beint frá arduinoinu.  
 2. miðju púnkt (90°)  
