@@ -7,12 +7,16 @@
 
 1. Vegna þess að servó mótorinn getur tekið rosalega mikið rafmagn í byrjun sem að getur endurræst arduinoið. Rafþéttirnir geyma rafmagnið svo að mótorinn tekur ekki beint frá arduinoinu.  
 2. miðju púnkt (90°)  
+
+https://youtu.be/6LSZCEYbVPk
   
 **4.3. DC Motors (1%)**  
   
 1. Til þess að við getum stjórnað hraðanum með þess að senda inn tölu milli 0 og 255.  
 2. Vegna þess að mótorinn getur tekið meiri rafmagn heldur enn 5v Usb getur höndlað.  
 3. Servo mótor snýst bara um 180° en venjulegur mótor 360°.  
+
+https://youtu.be/WjQjHNJYZjk
   
 **4.4. H-Bridge (1%)**  
   
@@ -23,4 +27,6 @@
   
 1. Það er byrjað með 'write' fall sem að tekur inn upplýsingar frá snúnings viðnáminu og notar það til þess að stilla hraðann. ef að takkin er niðri þá fer mótorinn afturubak. annars fer mótorinn í sína ákveðna leið.  
 2. pinni 8 heitir VCC1 og hann fær 5v á meðan að pinni 16 fær rafmagn frá því að keyra mótorinn. það getur verið allt frá 4.5V til 
-  36V
+  36V  
+
+https://youtu.be/r65jtVsLzsU
