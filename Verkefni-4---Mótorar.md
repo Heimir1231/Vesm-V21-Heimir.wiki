@@ -14,3 +14,8 @@
 2. Vegna þess að mótorinn getur tekið meiri rafmagn heldur enn 5v Usb getur höndlað.  
 3. Servo mótor snýst bara um 180° en venjulegur mótor 360°.  
   
+**4.4. H-Bridge (1%)**  
+  
+1. Það er notað L293D í að stjórna hraða í mótorum.
+2. Munurinn er að D í L293D þýðir að það er díód innbygt. L293 er ekki með það innbygt
+  
