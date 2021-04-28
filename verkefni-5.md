@@ -4,5 +4,5 @@
 
 3. hvað eru volatile breytur.  
    Volatile segir forritinu að ekki breyta kóðanum í keyrslu
-4. <a href="https://github.com/Heimir1231/Vesm-V21-Heimir/blob/main/kodi-3.1.ino">Kóði</a>
+4. <a href="https://github.com/Heimir1231/Vesm-V21-Heimir/blob/main/kodi-3.1.ino">Kóði</a>  
 **5.2**  
