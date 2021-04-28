@@ -7,3 +7,5 @@
 4. <a href="https://github.com/Heimir1231/Vesm-V21-Heimir/blob/main/kodi-3.1.ino">Kóði</a>  
   
 **5.2**  
+1. Þar sem að masterinn sendir bita á þrælinn í gegnum synchronous communication protocol.  
+2. 
