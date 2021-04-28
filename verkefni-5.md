@@ -1,2 +1,5 @@
-1. Hvernig notar þú interrupts?  
- Maður notar interrupts til þess að t.d. láta forritið gera eitthvað þegar að það er ýtt á taka eða að láta forritið gera eitthvað eftir ákveðin tíma
+1 og 2. Hvernig notar þú interrupts?  
+ Maður notar interrupts til þess að  láta forritið gera eitthvað annað t.d. láta forritið gera eitthvað þegar að það er ýtt á taka eða að láta forritið gera eitthvað eftir ákveðin tíma.  
+  
+3. hvað eru volatile breytur.  
+   Volatile segir forritinu að ekki breyta kóðanum í keyrslu
