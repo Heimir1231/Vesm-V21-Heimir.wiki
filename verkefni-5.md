@@ -8,6 +8,7 @@
   
 **5.2**  
 1. Þar sem að masterinn sendir bita á þrælinn í gegnum synchronous communication protocol.  
-2. Masterinn sendir bita á þrælin í gegnum Mosi tengið og hann svarar í gegnum Miso. SCLK er notað til þess að segja þrælinum hversu langan tíma hver biti tekur og ss/cs er til þess að ákveða á hvaða þræl að senda gögnin.
+2. Masterinn sendir bita á þrælin í gegnum Mosi tengið og hann svarar í gegnum Miso. SCLK er notað til þess að segja þrælinum hversu langan tíma hver biti tekur og ss/cs er til þess að ákveða á hvaða þræl að senda gögnin.  
+  
 **5.3**  
 1. 
