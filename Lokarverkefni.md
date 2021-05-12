@@ -19,4 +19,4 @@ Enginn skynjari:
 ![20210416_114813](https://user-images.githubusercontent.com/70374577/118000289-347a4900-b335-11eb-8d91-bf7253cbd50d.jpg)  
   
 Skynjari en enginn ljós:  
-![20210505_140437](https://user-images.githubusercontent.com/70374577/118000433-54117180-b335-11eb-9d9d-3ab440d71c9f.jpg)  
+![20210505_140441](https://user-images.githubusercontent.com/70374577/118004249-d0f21a80-b338-11eb-858e-36d045fcc560.jpg)
