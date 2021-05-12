@@ -19,4 +19,7 @@ Enginn skynjari:
 ![20210416_114813](https://user-images.githubusercontent.com/70374577/118000289-347a4900-b335-11eb-8d91-bf7253cbd50d.jpg)  
   
 Skynjari en enginn ljós:  
-![20210505_140441](https://user-images.githubusercontent.com/70374577/118004249-d0f21a80-b338-11eb-858e-36d045fcc560.jpg)
+![20210505_140441](https://user-images.githubusercontent.com/70374577/118004249-d0f21a80-b338-11eb-858e-36d045fcc560.jpg)  
+  
+Bíllinn tilbúinn:  
+![20210512_151040](https://user-images.githubusercontent.com/70374577/118004370-ed8e5280-b338-11eb-8c51-bf3c18e70557.jpg)  
