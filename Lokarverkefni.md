@@ -15,3 +15,5 @@ Til þess að gera bílinn flottari setti ég hvít ljós að framan og rauð a�
     
 **Myndir**  
   
+Enginn skynjari:   
+![20210416_114813](https://user-images.githubusercontent.com/70374577/118000289-347a4900-b335-11eb-8d91-bf7253cbd50d.jpg)
