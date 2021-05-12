@@ -28,4 +28,5 @@ Bíllinn tilbúinn:
 **Kóði**  
 https://github.com/Heimir1231/Vesm-V21-Heimir/blob/main/sketch_apr16a.ino  
     
-**Videó af bílnum að keyra**  
+**Videó af bílnum að keyra (Myndbandið virkar. þarf bara að horfa á það í smá tíma og þá er virknin sýnd)**  
+https://www.youtube.com/watch?v=3jeDWg2zEMM&ab_channel=HeimirBerg
