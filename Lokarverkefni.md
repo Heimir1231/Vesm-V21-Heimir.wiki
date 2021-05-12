@@ -26,3 +26,6 @@ Bíllinn tilbúinn:
    
    
 **Kóði**  
+https://github.com/Heimir1231/Vesm-V21-Heimir/blob/main/sketch_apr16a.ino  
+    
+**Videó af bílnum að keyra**  
